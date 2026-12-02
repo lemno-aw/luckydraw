@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="<%= BASE_URL %>favicon.ico">
+    <link
+      rel="stylesheet"
+      href="https://at.alicdn.com/t/font_1594571_5oi8u1hs5fy.css"/>
+    <title>luckydraw</title>
+    
+    <!-- 永久生效：基于控制台验证成功的.container选择器 -->
+   <style>
+  /* 弹窗外层：只负责居中和高度 */
+#resbox {
+  max-width: 95%;
+  margin: 0 auto;
+  height: 70vh;           /* 用 height，不用 max-height */
+  padding: 20px;
+  box-sizing: border-box;
+
+  overflow: hidden;       /* ❗这里不滚 */
+}
+
+/* 真正负责滚动的容器 */
+body .container {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, 110px);
+  gap: 16px;
+
+  width: 100%;
+  height: calc(70vh - 120px); 
+  /* ↑ 关键：减去标题 + padding + 其他元素高度 */
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding-right: 20px;    /* 给滚动条留空间 */
+  box-sizing: border-box;
+}
+
+
+/* 单个卡片 */
+body .container > span {
+  width: 110px;
+  min-height: 80px;
+
+  padding: 10px;
+  text-align: center;
+  line-height: 1.4;
+
+  box-sizing: border-box;
+  white-space: normal;
+}
+</style>
+  </head>
+  <body>
+    <noscript>
+      <strong>We're sorry but luckydraw doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+    </noscript>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+  </body>
+</html>
