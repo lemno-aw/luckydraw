@@ -48,7 +48,7 @@
 
 ## windows 软件版本
 
-- 本程序的 windows 软件版本下载[安装包](https://github.com/vitozyf/lucky-draw/releases)
+- 本抽奖程序的 windows 软件版本下载[安装包](https://github.com/vitozyf/lucky-draw/releases)
 
 ## Donation
 
